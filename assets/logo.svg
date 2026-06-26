@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 64" role="img" aria-label="AgroLoc - Locação de Tratores">
+  <!-- Badge / ícone -->
+  <g>
+    <rect x="2" y="6" width="52" height="52" rx="14" fill="#2e7d32"/>
+    <rect x="2" y="6" width="52" height="52" rx="14" fill="url(#g1)"/>
+    <!-- trator -->
+    <g transform="translate(9,12)">
+      <!-- escapamento -->
+      <rect x="17" y="2" width="3" height="10" rx="1.5" fill="#1b3a1f"/>
+      <!-- cabine -->
+      <path d="M21 9 h9 a3 3 0 0 1 3 3 v6 h-15 v-6 a3 3 0 0 1 3-3 z" fill="#f9a825"/>
+      <rect x="22" y="11" width="8" height="5.5" rx="1" fill="#cdeafe"/>
+      <!-- corpo -->
+      <rect x="14" y="18" width="20" height="9" rx="2" fill="#f9a825"/>
+      <!-- capô -->
+      <rect x="4" y="20" width="12" height="8" rx="2" fill="#ffce54"/>
+      <rect x="4" y="22.5" width="3" height="3" rx="1" fill="#1b3a1f"/>
+      <!-- roda traseira -->
+      <circle cx="29" cy="31" r="9" fill="#1b3a1f"/>
+      <circle cx="29" cy="31" r="3.6" fill="#e8f5e9"/>
+      <!-- roda dianteira -->
+      <circle cx="9" cy="33" r="5.5" fill="#1b3a1f"/>
+      <circle cx="9" cy="33" r="2.2" fill="#e8f5e9"/>
+    </g>
+  </g>
+  <!-- Wordmark -->
+  <text x="66" y="34" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="27" font-weight="800" letter-spacing="-1" fill="#14401a">Agro<tspan fill="#f9a825">Loc</tspan></text>
+  <text x="67" y="50" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="3.2" fill="#6d8a6f">LOCAÇÃO DE TRATORES</text>
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3a9b40"/>
+      <stop offset="1" stop-color="#1b5e20"/>
+    </linearGradient>
+  </defs>
+</svg>
